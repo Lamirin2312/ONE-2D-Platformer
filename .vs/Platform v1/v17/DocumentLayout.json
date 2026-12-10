@@ -1,0 +1,230 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Platform v1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Platform v1\\Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|d:\\platform v1\\assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\shopmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\playercontronller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playercontronller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\tutorialui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tutorialui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\levelselectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\levelselectmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\audiomanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gamemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\Platform v1\\Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\checkpoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|D:\\Platform v1\\assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E8564617-2A81-B3FE-6405-BE7D739F56DF}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\enemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "URPPreprocessBuild.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs",
+              "ToolTip": "D:\\Platform v1\\Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.render-pipelines.universal@e9f15c489688\\Editor\\BuildProcessors\\URPPreprocessBuild.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAhwEgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T08:44:42.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TutorialUI.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\TutorialUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TutorialUI.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\TutorialUI.cs",
+              "RelativeToolTip": "Assets\\Script\\TutorialUI.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T04:26:35.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LevelSelectManager.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\LevelSelectManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LevelSelectManager.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\LevelSelectManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LevelSelectManager.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T03:44:13.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GridEditorUtility.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs",
+              "RelativeDocumentMoniker": "Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs",
+              "ToolTip": "D:\\Platform v1\\Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs",
+              "RelativeToolTip": "Library\\PackageCache\\com.unity.2d.tilemap@f011712243ad\\Editor\\GridEditorUtility.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAjwCMAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T11:56:46.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShopManager.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\ShopManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ShopManager.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\ShopManager.cs",
+              "RelativeToolTip": "Assets\\Script\\ShopManager.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAkwD0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:16:15.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Checkpoint.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\Checkpoint.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Checkpoint.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\Checkpoint.cs",
+              "RelativeToolTip": "Assets\\Script\\Checkpoint.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA9wBIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-13T14:40:50.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameManager.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\GameManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameManager.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\GameManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameManager.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAiwLAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T16:54:39.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MovingPlatform.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\MovingPlatform.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MovingPlatform.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\MovingPlatform.cs",
+              "RelativeToolTip": "Assets\\Script\\MovingPlatform.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T19:21:12.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AudioManager.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\AudioManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AudioManager.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\AudioManager.cs",
+              "RelativeToolTip": "Assets\\Script\\AudioManager.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T18:55:18.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\Menu.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Menu.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\Menu.cs",
+              "RelativeToolTip": "Assets\\Script\\Menu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T18:47:45.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Enemy.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\Enemy.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\Enemy.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\Enemy.cs",
+              "RelativeToolTip": "Assets\\Script\\Enemy.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwB0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T17:59:25.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerCollision.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\PlayerCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerCollision.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\PlayerCollision.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerCollision.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-10T16:50:03.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerContronller.cs",
+              "DocumentMoniker": "D:\\Platform v1\\Assets\\Script\\PlayerContronller.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\PlayerContronller.cs",
+              "ToolTip": "D:\\Platform v1\\Assets\\Script\\PlayerContronller.cs",
+              "RelativeToolTip": "Assets\\Script\\PlayerContronller.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAIBJwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T16:23:55.209Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

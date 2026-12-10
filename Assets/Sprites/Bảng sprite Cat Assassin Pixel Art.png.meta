@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: e6a30860137de814d872f9e432d1c32c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8384058057085944758
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_0"
+  - first:
+      213: 1655086299073889687
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_1"
+  - first:
+      213: -6018774454310782147
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_2"
+  - first:
+      213: -4077047226699987541
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_3"
+  - first:
+      213: 4578397457981336560
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_4"
+  - first:
+      213: -1206566870512349941
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_5"
+  - first:
+      213: 4693529807283156585
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_6"
+  - first:
+      213: 8036473066775081726
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_7"
+  - first:
+      213: -4378526260812894948
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_8"
+  - first:
+      213: 5771151559639500668
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_9"
+  - first:
+      213: 2974758639083590455
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_10"
+  - first:
+      213: -8823589695571250701
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_11"
+  - first:
+      213: -2295985718707452602
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_12"
+  - first:
+      213: 7849533708458462242
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_13"
+  - first:
+      213: 3623802382998935831
+    second: "B\u1EA3ng sprite Cat Assassin Pixel Art_14"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 140
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_0"
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 475
+        width: 187
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b30cdcd1682a5470800000000000000
+      internalID: 8384058057085944758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_3"
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 475
+        width: 191
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba54e00062b6b67c0800000000000000
+      internalID: -4077047226699987541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_4"
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 240
+        width: 213
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb678b0b3cb98f30800000000000000
+      internalID: 4578397457981336560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_5"
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 245
+        width: 225
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0d4b5de2d9614fe0800000000000000
+      internalID: -1206566870512349941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_6"
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 246
+        width: 226
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966f1d90e74c22140800000000000000
+      internalID: 4693529807283156585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_7"
+      rect:
+        serializedVersion: 2
+        x: 1278
+        y: 235
+        width: 216
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef27f18dca9478f60800000000000000
+      internalID: 8036473066775081726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_8"
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 7
+        width: 220
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d278070995c33c0800000000000000
+      internalID: -4378526260812894948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_11"
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 6
+        width: 208
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1bda7dbef4c8580800000000000000
+      internalID: -8823589695571250701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_1"
+      rect:
+        serializedVersion: 2
+        x: 622
+        y: 474
+        width: 188
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3b9cfeb2a1af0e4ba67e92fcd91b568
+      internalID: 1655086299073889687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_2"
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 473
+        width: 189
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed2df3389e6ae1e40a0a00f1aecc27c0
+      internalID: -6018774454310782147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_9"
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 17
+        width: 212
+        height: 215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9c89314507e7e24289cf85e19ded8d5
+      internalID: 5771151559639500668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite Cat Assassin Pixel Art_10"
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 34
+        width: 211
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebb17419bcac06a4a9c9804c60fea643
+      internalID: 2974758639083590455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5d350f2b3f3005343881dacd73db6935
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_0": 8384058057085944758
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_1": 1655086299073889687
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_10": 2974758639083590455
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_11": -8823589695571250701
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_12": -2295985718707452602
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_13": 7849533708458462242
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_14": 3623802382998935831
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_15": 336820592
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_2": -6018774454310782147
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_3": -4077047226699987541
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_4": 4578397457981336560
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_5": -1206566870512349941
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_6": 4693529807283156585
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_7": 8036473066775081726
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_8": -4378526260812894948
+      "B\u1EA3ng sprite Cat Assassin Pixel Art_9": 5771151559639500668
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

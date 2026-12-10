@@ -1,0 +1,1366 @@
+fileFormatVersion: 2
+guid: 85225f4f2ecb2704aa577e02b9d84300
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6977359836820842964
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_0"
+  - first:
+      213: 5632976989454628137
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_1"
+  - first:
+      213: -4115503007394232536
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_2"
+  - first:
+      213: 4907625189503858010
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_3"
+  - first:
+      213: -1579122991962211354
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_4"
+  - first:
+      213: -1961153786955881001
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_5"
+  - first:
+      213: -8485949749257472711
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_6"
+  - first:
+      213: 3825112121554201372
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_7"
+  - first:
+      213: 2699289242478456294
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_8"
+  - first:
+      213: 7539839729133798696
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_9"
+  - first:
+      213: -7859751159908766150
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_10"
+  - first:
+      213: -4379865477195545774
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_11"
+  - first:
+      213: 6309769572595235423
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_12"
+  - first:
+      213: 6450041144088946029
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_13"
+  - first:
+      213: 3568105898033413387
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_14"
+  - first:
+      213: -4211779300503885154
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_15"
+  - first:
+      213: -8881136467855985150
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_16"
+  - first:
+      213: 3509280095125596096
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_17"
+  - first:
+      213: 1502772878031384154
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_18"
+  - first:
+      213: 1144687346739649310
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_19"
+  - first:
+      213: 6956827652872206267
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_20"
+  - first:
+      213: 1061649378693115892
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_21"
+  - first:
+      213: 2196951002710091502
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_22"
+  - first:
+      213: 6328884895416320109
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_23"
+  - first:
+      213: -1637703333493810159
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_24"
+  - first:
+      213: 1482405281480303900
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_25"
+  - first:
+      213: -5016618770213973069
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_26"
+  - first:
+      213: -7447732102092883152
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_27"
+  - first:
+      213: 2489420121321870090
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_28"
+  - first:
+      213: -214102368139871416
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_29"
+  - first:
+      213: -1755106058407942346
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_30"
+  - first:
+      213: 7751268667402140592
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_31"
+  - first:
+      213: -7180040718148875467
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_32"
+  - first:
+      213: 313763678732834014
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_33"
+  - first:
+      213: 7246056311059730519
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_34"
+  - first:
+      213: 3770224393568856983
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_35"
+  - first:
+      213: 3485348692011231795
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_36"
+  - first:
+      213: -3977050912693476623
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_37"
+  - first:
+      213: -4891624513091318361
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_38"
+  - first:
+      213: -7717612494607155069
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_39"
+  - first:
+      213: -5185760118717040822
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_40"
+  - first:
+      213: 9028043124009408045
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_41"
+  - first:
+      213: 5063467853500390025
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_42"
+  - first:
+      213: 3517465762366772613
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_43"
+  - first:
+      213: 8275067645377071758
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_44"
+  - first:
+      213: 5544565335758821199
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_45"
+  - first:
+      213: -1105719647111354075
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_46"
+  - first:
+      213: 3838816858909764524
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_47"
+  - first:
+      213: 1533260216176446439
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_48"
+  - first:
+      213: -7456805269947608365
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_49"
+  - first:
+      213: 6735619794916225891
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_50"
+  - first:
+      213: 2110435111515334858
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_51"
+  - first:
+      213: 7047114117171547691
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_52"
+  - first:
+      213: 6370530541495344094
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_53"
+  - first:
+      213: -3375574455232183650
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_54"
+  - first:
+      213: 8833548498494687171
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_55"
+  - first:
+      213: -1036084032715190630
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_56"
+  - first:
+      213: 8321297175129208292
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_57"
+  - first:
+      213: -2913916213652072454
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_58"
+  - first:
+      213: 6749638761886358220
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_59"
+  - first:
+      213: -4299667349229484319
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_60"
+  - first:
+      213: -7902391855628276700
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_61"
+  - first:
+      213: -2038321673610831622
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_62"
+  - first:
+      213: 4965792130683933484
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_63"
+  - first:
+      213: 8559189093244777250
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_64"
+  - first:
+      213: 2847376646904300360
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_65"
+  - first:
+      213: -6741458496968658388
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_66"
+  - first:
+      213: -4905263124394273261
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_67"
+  - first:
+      213: 3775127286579711392
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_68"
+  - first:
+      213: -323734049628202983
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_69"
+  - first:
+      213: 3795717168830827140
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_70"
+  - first:
+      213: -2367188373756344351
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_71"
+  - first:
+      213: 3179489114088831236
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_72"
+  - first:
+      213: 6043921794144198206
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_73"
+  - first:
+      213: 4440591062072676469
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_74"
+  - first:
+      213: -9097383545915927353
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_75"
+  - first:
+      213: -2996604874886348924
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_76"
+  - first:
+      213: 4759980637798324381
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_77"
+  - first:
+      213: -1159529420567113731
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_78"
+  - first:
+      213: -9121573598936912936
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_79"
+  - first:
+      213: -8995955474404144210
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_80"
+  - first:
+      213: -8936336101963622638
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_81"
+  - first:
+      213: -6611256672343743128
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_82"
+  - first:
+      213: -3528773498811700994
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_83"
+  - first:
+      213: 6745856831090216621
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_84"
+  - first:
+      213: -2137064927385804234
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_85"
+  - first:
+      213: 5644423406260032769
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_86"
+  - first:
+      213: -1517334758169676288
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_87"
+  - first:
+      213: -6919708046837117741
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_88"
+  - first:
+      213: 3884261039652132799
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_89"
+  - first:
+      213: -8039414081129534617
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_90"
+  - first:
+      213: 8721540166356365755
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_91"
+  - first:
+      213: -5492172644873054910
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_92"
+  - first:
+      213: 8527002100455438679
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_93"
+  - first:
+      213: -3567111389788916928
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_94"
+  - first:
+      213: 4972218300951968452
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_95"
+  - first:
+      213: -3339887457583175231
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_96"
+  - first:
+      213: 8393682634083228779
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_97"
+  - first:
+      213: 905711768693128297
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_98"
+  - first:
+      213: -3736482816164362770
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_99"
+  - first:
+      213: 8311453608590677474
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_100"
+  - first:
+      213: -7242935416147433850
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_101"
+  - first:
+      213: -2008400663791508869
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_102"
+  - first:
+      213: 8334794130014540289
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_103"
+  - first:
+      213: 4618376445937752561
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_104"
+  - first:
+      213: -6796285282712739584
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_105"
+  - first:
+      213: 6985015226408120470
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_106"
+  - first:
+      213: 2986000050375369598
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_107"
+  - first:
+      213: -6197197249234630200
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_108"
+  - first:
+      213: -4088032123676071393
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_109"
+  - first:
+      213: -8994340101759690040
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_110"
+  - first:
+      213: 7727243325287651801
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_111"
+  - first:
+      213: -3653399388664093300
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_112"
+  - first:
+      213: -1310873820697786433
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_113"
+  - first:
+      213: -3619539229147674763
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_114"
+  - first:
+      213: 352707054541982209
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_115"
+  - first:
+      213: 6997549933553425692
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_116"
+  - first:
+      213: -4609323001025459312
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_117"
+  - first:
+      213: -8821882867866389022
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_118"
+  - first:
+      213: -3470562429125869149
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_119"
+  - first:
+      213: 940574689198417144
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_120"
+  - first:
+      213: 2281808902945095560
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_121"
+  - first:
+      213: 5251439746468665607
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_122"
+  - first:
+      213: 542189201948722148
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_123"
+  - first:
+      213: 8453543656639395789
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_124"
+  - first:
+      213: -806613791418273293
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_125"
+  - first:
+      213: -6483499200436936332
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_126"
+  - first:
+      213: -3668397549016677970
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_127"
+  - first:
+      213: 8276934719636877083
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_128"
+  - first:
+      213: 573016298083425087
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_129"
+  - first:
+      213: 9177379348137219098
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_130"
+  - first:
+      213: -705291530528924332
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_131"
+  - first:
+      213: 1253630886317643953
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_132"
+  - first:
+      213: 2880035232549219075
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_133"
+  - first:
+      213: 5645056489257067629
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_134"
+  - first:
+      213: -540603432931341985
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_135"
+  - first:
+      213: 8854967708956541581
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_136"
+  - first:
+      213: 2362236997828020221
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_137"
+  - first:
+      213: 4292833297213573315
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_138"
+  - first:
+      213: -7940120582326324304
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_139"
+  - first:
+      213: -8047591628378834945
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_140"
+  - first:
+      213: 4237821441224105214
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_141"
+  - first:
+      213: -2429830336869389037
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_142"
+  - first:
+      213: 658782872124328101
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_143"
+  - first:
+      213: 3419486746612974189
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_144"
+  - first:
+      213: -319259802139826075
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_145"
+  - first:
+      213: 1006177672332440701
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_146"
+  - first:
+      213: -5966552605745096976
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_147"
+  - first:
+      213: 2518473234740605388
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_148"
+  - first:
+      213: -1220597204768769384
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_149"
+  - first:
+      213: -4573277404622717244
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_150"
+  - first:
+      213: -6421518940502829559
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_151"
+  - first:
+      213: -1487258498812897415
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_152"
+  - first:
+      213: -3798924580308732290
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_153"
+  - first:
+      213: -881396906652016514
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_154"
+  - first:
+      213: -4800102902189945702
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_155"
+  - first:
+      213: -592957735333326898
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_156"
+  - first:
+      213: -2670568014587944858
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_157"
+  - first:
+      213: 3820640345174836957
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_158"
+  - first:
+      213: -7004743944077484774
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_159"
+  - first:
+      213: 8649440535944821183
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_160"
+  - first:
+      213: 2975241747630076390
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_161"
+  - first:
+      213: 8747469596012697092
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_162"
+  - first:
+      213: 3041437383677692047
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_163"
+  - first:
+      213: -6087352473977876675
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_164"
+  - first:
+      213: 8816791812985458371
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_165"
+  - first:
+      213: 2720672868320268707
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_166"
+  - first:
+      213: -6419025787097505689
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_167"
+  - first:
+      213: -5514462306526048131
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_168"
+  - first:
+      213: -4361815701945331845
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_169"
+  - first:
+      213: 1185154244693616223
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_170"
+  - first:
+      213: -8186008857437381777
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_171"
+  - first:
+      213: -6885666680453331477
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_172"
+  - first:
+      213: -8660246374043336447
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_173"
+  - first:
+      213: 4671256155444532436
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_174"
+  - first:
+      213: -7563548299733626520
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_175"
+  - first:
+      213: -3115457104412164182
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_176"
+  - first:
+      213: -2301139645598966282
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_177"
+  - first:
+      213: -5141863373866214571
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_178"
+  - first:
+      213: -3894132699121573870
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_179"
+  - first:
+      213: -3408627131697797452
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_180"
+  - first:
+      213: 3752330448758553727
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_181"
+  - first:
+      213: 2400326192878057044
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_182"
+  - first:
+      213: 5514012678691973048
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_183"
+  - first:
+      213: 3058424082992003108
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_184"
+  - first:
+      213: -3700987580725047631
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_185"
+  - first:
+      213: -4586373929179867076
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_186"
+  - first:
+      213: 2007870673271760062
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_187"
+  - first:
+      213: -8178363791602864617
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_188"
+  - first:
+      213: -2771255439174685347
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_189"
+  - first:
+      213: -794340114566939609
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_190"
+  - first:
+      213: 3666962507790638219
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_191"
+  - first:
+      213: -7732938077925248801
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_192"
+  - first:
+      213: 9002964328236149501
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_193"
+  - first:
+      213: 134120896901282669
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_194"
+  - first:
+      213: 4182264566010046480
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_195"
+  - first:
+      213: 9105653372738694902
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_196"
+  - first:
+      213: -7906253057073450238
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_197"
+  - first:
+      213: -4728523700199244998
+    second: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_198"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 120
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_18"
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 709
+        width: 184
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ee62578fbead410800000000000000
+      internalID: 1502772878031384154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_30"
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 709
+        width: 177
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637657db65c94a7e0800000000000000
+      internalID: -1755106058407942346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_34"
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 710
+        width: 166
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750513bd2d92f8460800000000000000
+      internalID: 7246056311059730519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_36"
+      rect:
+        serializedVersion: 2
+        x: 559
+        y: 709
+        width: 188
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33aa3b15b227e5030800000000000000
+      internalID: 3485348692011231795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_37"
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 708
+        width: 183
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f22347244daec8c0800000000000000
+      internalID: -3977050912693476623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_38"
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 709
+        width: 183
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ad499a1c657d1cb0800000000000000
+      internalID: -4891624513091318361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_64"
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 451
+        width: 182
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 223b04cb12958c670800000000000000
+      internalID: 8559189093244777250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_65"
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 451
+        width: 167
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843497c69f9e38720800000000000000
+      internalID: 2847376646904300360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_66"
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 451
+        width: 183
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22f42cf6378172a0800000000000000
+      internalID: -6741458496968658388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_69"
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 451
+        width: 183
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918563ad89dd18bf0800000000000000
+      internalID: -323734049628202983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_70"
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 451
+        width: 167
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a430c87a81da430800000000000000
+      internalID: 3795717168830827140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_96"
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 451
+        width: 168
+        height: 183
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9e8f48d0656a1d0800000000000000
+      internalID: -3339887457583175231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_121"
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 159
+        width: 156
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fbd519b1d9aaf10800000000000000
+      internalID: 2281808902945095560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_136"
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 71
+        width: 156
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82c8e5373a23ea70800000000000000
+      internalID: 8854967708956541581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_139"
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 113
+        width: 156
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3fba026660fc190800000000000000
+      internalID: -7940120582326324304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_160"
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 70
+        width: 179
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9fada375cf80870800000000000000
+      internalID: 8649440535944821183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_165"
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 70
+        width: 154
+        height: 176
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce0297c0798b5a70800000000000000
+      internalID: 8816791812985458371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_171"
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 63
+        width: 174
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6b5e34c054756e80800000000000000
+      internalID: -8186008857437381777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_180"
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 136
+        width: 178
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6e463feaf12b0d0800000000000000
+      internalID: -3408627131697797452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_193"
+      rect:
+        serializedVersion: 2
+        x: 991
+        y: 91
+        width: 158
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfa67065b54f0fc70800000000000000
+      internalID: 9002964328236149501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e0bd349ee4865b04abb8a848805865fa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_0": 6977359836820842964
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_1": 5632976989454628137
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_10": -7859751159908766150
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_100": 8311453608590677474
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_101": -7242935416147433850
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_102": -2008400663791508869
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_103": 8334794130014540289
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_104": 4618376445937752561
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_105": -6796285282712739584
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_106": 6985015226408120470
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_107": 2986000050375369598
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_108": -6197197249234630200
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_109": -4088032123676071393
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_11": -4379865477195545774
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_110": -8994340101759690040
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_111": 7727243325287651801
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_112": -3653399388664093300
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_113": -1310873820697786433
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_114": -3619539229147674763
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_115": 352707054541982209
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_116": 6997549933553425692
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_117": -4609323001025459312
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_118": -8821882867866389022
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_119": -3470562429125869149
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_12": 6309769572595235423
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_120": 940574689198417144
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_121": 2281808902945095560
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_122": 5251439746468665607
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_123": 542189201948722148
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_124": 8453543656639395789
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_125": -806613791418273293
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_126": -6483499200436936332
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_127": -3668397549016677970
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_128": 8276934719636877083
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_129": 573016298083425087
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_13": 6450041144088946029
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_130": 9177379348137219098
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_131": -705291530528924332
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_132": 1253630886317643953
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_133": 2880035232549219075
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_134": 5645056489257067629
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_135": -540603432931341985
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_136": 8854967708956541581
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_137": 2362236997828020221
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_138": 4292833297213573315
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_139": -7940120582326324304
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_14": 3568105898033413387
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_140": -8047591628378834945
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_141": 4237821441224105214
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_142": -2429830336869389037
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_143": 658782872124328101
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_144": 3419486746612974189
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_145": -319259802139826075
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_146": 1006177672332440701
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_147": -5966552605745096976
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_148": 2518473234740605388
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_149": -1220597204768769384
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_15": -4211779300503885154
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_150": -4573277404622717244
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_151": -6421518940502829559
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_152": -1487258498812897415
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_153": -3798924580308732290
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_154": -881396906652016514
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_155": -4800102902189945702
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_156": -592957735333326898
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_157": -2670568014587944858
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_158": 3820640345174836957
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_159": -7004743944077484774
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_16": -8881136467855985150
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_160": 8649440535944821183
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_161": 2975241747630076390
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_162": 8747469596012697092
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_163": 3041437383677692047
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_164": -6087352473977876675
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_165": 8816791812985458371
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_166": 2720672868320268707
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_167": -6419025787097505689
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_168": -5514462306526048131
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_169": -4361815701945331845
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_17": 3509280095125596096
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_170": 1185154244693616223
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_171": -8186008857437381777
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_172": -6885666680453331477
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_173": -8660246374043336447
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_174": 4671256155444532436
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_175": -7563548299733626520
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_176": -3115457104412164182
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_177": -2301139645598966282
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_178": -5141863373866214571
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_179": -3894132699121573870
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_18": 1502772878031384154
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_180": -3408627131697797452
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_181": 3752330448758553727
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_182": 2400326192878057044
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_183": 5514012678691973048
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_184": 3058424082992003108
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_185": -3700987580725047631
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_186": -4586373929179867076
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_187": 2007870673271760062
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_188": -8178363791602864617
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_189": -2771255439174685347
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_19": 1144687346739649310
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_190": -794340114566939609
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_191": 3666962507790638219
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_192": -7732938077925248801
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_193": 9002964328236149501
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_194": 134120896901282669
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_195": 4182264566010046480
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_196": 9105653372738694902
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_197": -7906253057073450238
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_198": -4728523700199244998
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_2": -4115503007394232536
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_20": 6956827652872206267
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_21": 1061649378693115892
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_22": 2196951002710091502
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_23": 6328884895416320109
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_24": -1637703333493810159
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_25": 1482405281480303900
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_26": -5016618770213973069
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_27": -7447732102092883152
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_28": 2489420121321870090
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_29": -214102368139871416
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_3": 4907625189503858010
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_30": -1755106058407942346
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_31": 7751268667402140592
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_32": -7180040718148875467
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_33": 313763678732834014
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_34": 7246056311059730519
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_35": 3770224393568856983
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_36": 3485348692011231795
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_37": -3977050912693476623
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_38": -4891624513091318361
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_39": -7717612494607155069
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_4": -1579122991962211354
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_40": -5185760118717040822
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_41": 9028043124009408045
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_42": 5063467853500390025
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_43": 3517465762366772613
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_44": 8275067645377071758
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_45": 5544565335758821199
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_46": -1105719647111354075
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_47": 3838816858909764524
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_48": 1533260216176446439
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_49": -7456805269947608365
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_5": -1961153786955881001
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_50": 6735619794916225891
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_51": 2110435111515334858
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_52": 7047114117171547691
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_53": 6370530541495344094
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_54": -3375574455232183650
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_55": 8833548498494687171
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_56": -1036084032715190630
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_57": 8321297175129208292
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_58": -2913916213652072454
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_59": 6749638761886358220
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_6": -8485949749257472711
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_60": -4299667349229484319
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_61": -7902391855628276700
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_62": -2038321673610831622
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_63": 4965792130683933484
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_64": 8559189093244777250
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_65": 2847376646904300360
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_66": -6741458496968658388
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_67": -4905263124394273261
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_68": 3775127286579711392
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_69": -323734049628202983
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_7": 3825112121554201372
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_70": 3795717168830827140
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_71": -2367188373756344351
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_72": 3179489114088831236
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_73": 6043921794144198206
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_74": 4440591062072676469
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_75": -9097383545915927353
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_76": -2996604874886348924
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_77": 4759980637798324381
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_78": -1159529420567113731
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_79": -9121573598936912936
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_8": 2699289242478456294
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_80": -8995955474404144210
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_81": -8936336101963622638
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_82": -6611256672343743128
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_83": -3528773498811700994
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_84": 6745856831090216621
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_85": -2137064927385804234
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_86": 5644423406260032769
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_87": -1517334758169676288
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_88": -6919708046837117741
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_89": 3884261039652132799
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_9": 7539839729133798696
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_90": -8039414081129534617
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_91": 8721540166356365755
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_92": -5492172644873054910
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_93": 8527002100455438679
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_94": -3567111389788916928
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_95": 4972218300951968452
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_96": -3339887457583175231
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_97": 8393682634083228779
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_98": 905711768693128297
+      "B\u1EA3ng sprite pixel ninja ch\u1EA1y nh\u1EA3y_99": -3736482816164362770
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
